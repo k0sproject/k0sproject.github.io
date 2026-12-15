@@ -144,8 +144,13 @@ Colors:
 		url("../webfonts/dejavu-sans-mono/DejaVuSansMono-Bold.woff2") format("woff2");
   }
 
-  .k0s-typography {
+  .k0s-typography,
+  pre,
+  code {
 	font-family: "DejaVu Sans Mono", "Menlo", "Consolas", "Liberation Mono", monospace;
+  }
+
+  .k0s-typography {
 	font-style: normal;
   }
   
