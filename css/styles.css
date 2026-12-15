@@ -77,6 +77,23 @@ Colors:
   /*     01. General Styles     */
   /******************************/
   
+  /* Overpass 4.000 (variable, RedHatOfficial/Overpass@c580d28), subset to Latin */
+  @font-face {
+	font-family: "Overpass";
+	font-style: normal;
+	font-weight: 100 900;
+	font-display: swap;
+	src: url("../webfonts/overpass/Overpass.woff2") format("woff2");
+  }
+
+  @font-face {
+	font-family: "Overpass";
+	font-style: italic;
+	font-weight: 100 900;
+	font-display: swap;
+	src: url("../webfonts/overpass/Overpass-Italic.woff2") format("woff2");
+  }
+
   body,
   html {
 	width: 100%;
@@ -108,8 +125,32 @@ Colors:
 	  text-align: center;
   }
   
+  /* DejaVu Sans Mono 2.37, subset to Basic Latin and Latin-1 Supplement */
+  @font-face {
+	font-family: "DejaVu Sans Mono";
+	font-style: normal;
+	font-weight: 400;
+	font-display: swap;
+	src: local("DejaVu Sans Mono"), local("DejaVuSansMono"),
+		url("../webfonts/dejavu-sans-mono/DejaVuSansMono.woff2") format("woff2");
+  }
+
+  @font-face {
+	font-family: "DejaVu Sans Mono";
+	font-style: normal;
+	font-weight: 700;
+	font-display: swap;
+	src: local("DejaVu Sans Mono Bold"), local("DejaVuSansMono-Bold"),
+		url("../webfonts/dejavu-sans-mono/DejaVuSansMono-Bold.woff2") format("woff2");
+  }
+
+  .k0s-typography,
+  pre,
+  code {
+	font-family: "DejaVu Sans Mono", "Menlo", "Consolas", "Liberation Mono", monospace;
+  }
+
   .k0s-typography {
-	font-family: "Menlo", "Consolas";
 	font-style: normal;
   }
   
@@ -1723,6 +1764,7 @@ Colors:
   }
   
   .footer .fa-stack {
+	  width: 2em;
 	  margin-bottom: 0.75rem;
 	  margin-right: 0.5rem;
 	  font-size: 1.5rem;
@@ -2094,6 +2136,7 @@ Colors:
 	  }
   
 	  .navbar-custom .fa-stack {
+		  width: 2em;
 		  margin-bottom: 0.1875rem;
 		  margin-left: 0.375rem;
 		  font-size: 1rem;
